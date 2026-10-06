@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<!--
+  Holonomic mobile robot with a 360-degree camera ("omni_bot").
+
+  * Base: round chassis with three omni wheels (Robotino-like kiwi drive).
+    The omni-wheel kinematics is abstracted by Gazebo's VelocityControl
+    system, i.e. the base follows commanded (vx, vy, wz) twists ideally.
+  * 360-degree camera: a rig of four pinhole cameras sharing one optical
+    centre on top of a mast (yaw 0/90/180/270 deg, tilted down by
+    `cam_pitch`).  Their images are stitched into one equirectangular
+    panorama by the `panorama_stitcher` node, exactly like the firmware of
+    a consumer 360-degree camera does.
+-->
+<robot name="omni_bot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:arg name="robot_name" default="omni_bot"/>
+  <xacro:arg name="camera_rate" default="15"/>
+  <xacro:arg name="camera_resolution" default="480"/>
+
+  <xacro:property name="robot_name" value="$(arg robot_name)"/>
+  <xacro:property name="body_radius" value="0.22"/>
+  <xacro:property name="body_bottom" value="0.04"/>
+  <xacro:property name="body_top" value="0.20"/>
+  <xacro:property name="wheel_radius" value="0.05"/>
+  <xacro:property name="wheel_width" value="0.035"/>
+  <xacro:property name="wheel_offset" value="0.175"/>
+  <xacro:property name="camera_height" value="0.75"/>
+  <xacro:property name="cam_pitch" value="0.4363"/>      <!-- 25 deg down -->
+  <xacro:property name="cam_hfov" value="1.9199"/>       <!-- 110 deg -->
+  <xacro:property name="cam_res" value="$(arg camera_resolution)"/>
+  <xacro:property name="cam_rate" value="$(arg camera_rate)"/>
+  <xacro:property name="PI" value="3.14159265359"/>
+
+  <material name="shell"><color rgba="0.93 0.93 0.95 1"/></material>
+  <material name="graphite"><color rgba="0.16 0.17 0.19 1"/></material>
+  <material name="accent"><color rgba="0.98 0.45 0.08 1"/></material>
+  <material name="rubber"><color rgba="0.05 0.05 0.05 1"/></material>
+  <material name="alu"><color rgba="0.70 0.72 0.75 1"/></material>
+  <material name="lens"><color rgba="0.10 0.35 0.85 1"/></material>
+
+  <!-- ============================================================ base -->
+  <link name="base_link"/>
+
+  <joint name="chassis_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="chassis_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="chassis_link">
+    <inertial>
+      <origin xyz="0 0 0.11"/>
+      <mass value="9.0"/>
+      <inertia ixx="0.13" ixy="0" ixz="0" iyy="0.13" iyz="0" izz="0.22"/>
+    </inertial>
+    <!-- main shell -->
+    <visual>
+      <origin xyz="0 0 ${(body_bottom + body_top) / 2}"/>
+      <geometry><cylinder radius="${body_radius}" length="${body_top - body_bottom}"/></geometry>
+      <material name="shell"/>
+    </visual>
+    <!-- bumper ring -->
+    <visual>
+      <origin xyz="0 0 ${body_bottom + 0.035}"/>
+      <geometry><cylinder radius="${body_radius + 0.008}" length="0.05"/></geometry>
+      <material name="accent"/>
+    </visual>
+    <!-- top plate -->
+    <visual>
+      <origin xyz="0 0 ${body_top + 0.006}"/>
+      <geometry><cylinder radius="${body_radius - 0.02}" length="0.012"/></geometry>
+      <material name="graphite"/>
+    </visual>
+    <!-- heading indicator (front) -->
+    <visual>
+      <origin xyz="${body_radius - 0.06} 0 ${body_top + 0.014}"/>
+      <geometry><box size="0.07 0.03 0.006"/></geometry>
+      <material name="accent"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${(body_bottom + body_top) / 2}"/>
+      <geometry><cylinder radius="${body_radius}" length="${body_top - body_bottom}"/></geometry>
+    </collision>
+    <!-- three frictionless contact spheres under the omni wheels -->
+    <xacro:macro name="contact_sphere" params="angle">
+      <collision>
+        <origin xyz="${wheel_offset * cos(angle)} ${wheel_offset * sin(angle)} 0.03"/>
+        <geometry><sphere radius="0.03"/></geometry>
+      </collision>
+    </xacro:macro>
+    <xacro:contact_sphere angle="${PI / 3}"/>
+    <xacro:contact_sphere angle="${PI}"/>
+    <xacro:contact_sphere angle="${-PI / 3}"/>
+  </link>
+
+  <!-- omni wheels (visual only, kinematics handled by VelocityControl) -->
+  <xacro:macro name="omni_wheel" params="name angle">
+    <joint name="${name}_joint" type="fixed">
+      <parent link="chassis_link"/>
+      <child link="${name}_link"/>
+      <origin xyz="${wheel_offset * cos(angle)} ${wheel_offset * sin(angle)} ${wheel_radius}"
+              rpy="0 ${PI / 2} ${angle}"/>
+    </joint>
+    <link name="${name}_link">
+      <visual>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry>
+        <material name="rubber"/>
+      </visual>
+      <visual>
+        <geometry><cylinder radius="${wheel_radius * 0.45}" length="${wheel_width + 0.004}"/></geometry>
+        <material name="alu"/>
+      </visual>
+    </link>
+  </xacro:macro>
+  <xacro:omni_wheel name="wheel_front_left" angle="${PI / 3}"/>
+  <xacro:omni_wheel name="wheel_back" angle="${PI}"/>
+  <xacro:omni_wheel name="wheel_front_right" angle="${-PI / 3}"/>
+
+  <!-- ============================================================ mast -->
+  <joint name="mast_joint" type="fixed">
+    <parent link="chassis_link"/>
+    <child link="mast_link"/>
+    <origin xyz="0 0 ${body_top}"/>
+  </joint>
+  <link name="mast_link">
+    <visual>
+      <origin xyz="0 0 ${(camera_height - body_top - 0.05) / 2}"/>
+      <geometry><cylinder radius="0.014" length="${camera_height - body_top - 0.05}"/></geometry>
+      <material name="alu"/>
+    </visual>
+  </link>
+
+  <!-- ================================================= 360-degree camera -->
+  <joint name="omni_camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="omni_camera_link"/>
+    <origin xyz="0 0 ${camera_height}"/>
+  </joint>
+  <link name="omni_camera_link">
+    <visual>
+      <geometry><sphere radius="0.045"/></geometry>
+      <material name="graphite"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.035"/>
+      <geometry><cylinder radius="0.03" length="0.03"/></geometry>
+      <material name="graphite"/>
+    </visual>
+  </link>
+
+  <xacro:macro name="rig_camera" params="name yaw">
+    <joint name="cam_${name}_joint" type="fixed">
+      <parent link="omni_camera_link"/>
+      <child link="cam_${name}_link"/>
+      <origin xyz="0 0 0" rpy="0 ${cam_pitch} ${yaw}"/>
+    </joint>
+    <link name="cam_${name}_link">
+      <visual>
+        <origin xyz="0.041 0 0" rpy="0 ${PI / 2} 0"/>
+        <geometry><cylinder radius="0.017" length="0.008"/></geometry>
+        <material name="lens"/>
+      </visual>
+    </link>
+    <joint name="cam_${name}_optical_joint" type="fixed">
+      <parent link="cam_${name}_link"/>
+      <child link="cam_${name}_optical_frame"/>
+      <origin xyz="0 0 0" rpy="${-PI / 2} 0 ${-PI / 2}"/>
+    </joint>
+    <link name="cam_${name}_optical_frame"/>
+
+    <gazebo reference="cam_${name}_link">
+      <sensor name="cam_${name}" type="camera">
+        <always_on>true</always_on>
+        <update_rate>${cam_rate}</update_rate>
+        <visualize>false</visualize>
+        <topic>omni_camera/${name}/image_raw</topic>
+        <gz_frame_id>cam_${name}_optical_frame</gz_frame_id>
+        <camera>
+          <camera_info_topic>omni_camera/${name}/camera_info</camera_info_topic>
+          <horizontal_fov>${cam_hfov}</horizontal_fov>
+          <image>
+            <width>${cam_res}</width>
+            <height>${cam_res}</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip><near>0.08</near><far>60</far></clip>
+          <noise><type>gaussian</type><mean>0.0</mean><stddev>0.006</stddev></noise>
+          <!-- do not render GUI-only helper visuals (start/goal markers) -->
+          <visibility_mask>1</visibility_mask>
+        </camera>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+  <xacro:rig_camera name="front" yaw="0"/>
+  <xacro:rig_camera name="left" yaw="${PI / 2}"/>
+  <xacro:rig_camera name="back" yaw="${PI}"/>
+  <xacro:rig_camera name="right" yaw="${-PI / 2}"/>
+
+  <!-- ====================================================== Gazebo -->
+  <gazebo reference="chassis_link">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+  <gazebo>
+    <!-- ideal holonomic base: follows (vx, vy, wz) in the body frame -->
+    <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl">
+      <topic>/model/${robot_name}/cmd_vel</topic>
+    </plugin>
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <odom_frame>odom</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+      <dimensions>2</dimensions>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <odom_topic>/model/${robot_name}/odometry</odom_topic>
+      <tf_topic>/model/${robot_name}/tf</tf_topic>
+    </plugin>
+  </gazebo>
+</robot>

@@ -1,0 +1,920 @@
+{
+  "statistics": {
+    "runs": 20,
+    "successes": 20,
+    "success_rate_percent": 100.0,
+    "collisions": 0,
+    "min_clearance_m": 0.157,
+    "mean_min_clearance_m": 0.3,
+    "mean_time_s": 32.995,
+    "mean_path_efficiency": 0.873,
+    "mean_speed_mps": 0.473,
+    "mean_final_error_m": 0.037,
+    "max_total_rotation_deg": 0.0,
+    "vision_range_mae_m": 0.027,
+    "vision_detection_rate": 1.0,
+    "vision_phantom_rate": 0.001
+  },
+  "runs": [
+    {
+      "run": 1,
+      "seed": 1,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.038,
+      "collisions": 0,
+      "min_clearance_m": 0.3,
+      "min_clearance_at": [
+        -3.7,
+        -1.29
+      ],
+      "time_s": 32.75,
+      "distance_m": 15.606,
+      "mean_speed_mps": 0.477,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.616,
+      "path_efficiency": 0.872,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.032,
+      "vision_range_p95_m": 0.117,
+      "vision_range_bias_m": 0.028,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.008,
+        "2-4m": 0.035,
+        "4-6m": 0.077
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0006,
+      "vision_samples": 9299,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -92.3,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:49:20"
+    },
+    {
+      "run": 2,
+      "seed": 2,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.031,
+      "collisions": 0,
+      "min_clearance_m": 0.23,
+      "min_clearance_at": [
+        -4.75,
+        -1.38
+      ],
+      "time_s": 31.74,
+      "distance_m": 14.915,
+      "mean_speed_mps": 0.47,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.414,
+      "path_efficiency": 0.899,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.027,
+      "vision_range_p95_m": 0.116,
+      "vision_range_bias_m": 0.022,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.029,
+        "4-6m": 0.088
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0003,
+      "vision_samples": 9287,
+      "plans": 6,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 164.8,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:49:55"
+    },
+    {
+      "run": 3,
+      "seed": 3,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.034,
+      "collisions": 0,
+      "min_clearance_m": 0.343,
+      "min_clearance_at": [
+        -2.63,
+        -0.36
+      ],
+      "time_s": 30.94,
+      "distance_m": 14.654,
+      "mean_speed_mps": 0.474,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.511,
+      "path_efficiency": 0.922,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.028,
+      "vision_range_p95_m": 0.108,
+      "vision_range_bias_m": 0.022,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.03,
+        "4-6m": 0.08
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0007,
+      "vision_samples": 8975,
+      "plans": 6,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 139.2,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:50:28"
+    },
+    {
+      "run": 4,
+      "seed": 4,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.044,
+      "collisions": 0,
+      "min_clearance_m": 0.365,
+      "min_clearance_at": [
+        -2.94,
+        -2.29
+      ],
+      "time_s": 30.75,
+      "distance_m": 14.631,
+      "mean_speed_mps": 0.476,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.475,
+      "path_efficiency": 0.921,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.027,
+      "vision_range_p95_m": 0.104,
+      "vision_range_bias_m": 0.022,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.029,
+        "4-6m": 0.071
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0014,
+      "vision_samples": 8856,
+      "plans": 6,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 133.5,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:51:02"
+    },
+    {
+      "run": 5,
+      "seed": 5,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.041,
+      "collisions": 0,
+      "min_clearance_m": 0.291,
+      "min_clearance_at": [
+        4.18,
+        0.65
+      ],
+      "time_s": 33.54,
+      "distance_m": 15.98,
+      "mean_speed_mps": 0.476,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.424,
+      "path_efficiency": 0.84,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.032,
+      "vision_range_p95_m": 0.119,
+      "vision_range_bias_m": 0.026,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.033,
+        "4-6m": 0.08
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.001,
+      "vision_samples": 9514,
+      "plans": 9,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 156.2,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:51:38"
+    },
+    {
+      "run": 6,
+      "seed": 6,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.043,
+      "collisions": 0,
+      "min_clearance_m": 0.355,
+      "min_clearance_at": [
+        -2.58,
+        2.1
+      ],
+      "time_s": 31.35,
+      "distance_m": 14.905,
+      "mean_speed_mps": 0.475,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.798,
+      "path_efficiency": 0.926,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.028,
+      "vision_range_p95_m": 0.105,
+      "vision_range_bias_m": 0.025,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.029,
+        "4-6m": 0.072
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0002,
+      "vision_samples": 9160,
+      "plans": 4,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -152.8,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:52:13"
+    },
+    {
+      "run": 7,
+      "seed": 7,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.041,
+      "collisions": 0,
+      "min_clearance_m": 0.348,
+      "min_clearance_at": [
+        0.13,
+        -3.85
+      ],
+      "time_s": 38.33,
+      "distance_m": 18.114,
+      "mean_speed_mps": 0.473,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.447,
+      "path_efficiency": 0.742,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.022,
+      "vision_range_p95_m": 0.092,
+      "vision_range_bias_m": 0.018,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.025,
+        "4-6m": 0.072
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 11066,
+      "plans": 12,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -77.6,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:52:54"
+    },
+    {
+      "run": 8,
+      "seed": 8,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.043,
+      "collisions": 0,
+      "min_clearance_m": 0.157,
+      "min_clearance_at": [
+        -3.75,
+        -2.54
+      ],
+      "time_s": 33.34,
+      "distance_m": 15.589,
+      "mean_speed_mps": 0.468,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.423,
+      "path_efficiency": 0.861,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.024,
+      "vision_range_p95_m": 0.094,
+      "vision_range_bias_m": 0.019,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.028,
+        "4-6m": 0.069
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0012,
+      "vision_samples": 9884,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -157.4,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:53:30"
+    },
+    {
+      "run": 9,
+      "seed": 9,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.035,
+      "collisions": 0,
+      "min_clearance_m": 0.161,
+      "min_clearance_at": [
+        3.58,
+        0.27
+      ],
+      "time_s": 32.73,
+      "distance_m": 15.211,
+      "mean_speed_mps": 0.465,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.861,
+      "path_efficiency": 0.911,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.024,
+      "vision_range_p95_m": 0.098,
+      "vision_range_bias_m": 0.019,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.006,
+        "2-4m": 0.027,
+        "4-6m": 0.072
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.001,
+      "vision_samples": 9651,
+      "plans": 10,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 120.4,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:54:06"
+    },
+    {
+      "run": 10,
+      "seed": 10,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.035,
+      "collisions": 0,
+      "min_clearance_m": 0.226,
+      "min_clearance_at": [
+        4.08,
+        2.79
+      ],
+      "time_s": 32.75,
+      "distance_m": 15.409,
+      "mean_speed_mps": 0.47,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.576,
+      "path_efficiency": 0.881,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.027,
+      "vision_range_p95_m": 0.108,
+      "vision_range_bias_m": 0.023,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.008,
+        "2-4m": 0.029,
+        "4-6m": 0.077
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0009,
+      "vision_samples": 9572,
+      "plans": 8,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -88.5,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:54:41"
+    },
+    {
+      "run": 11,
+      "seed": 11,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.035,
+      "collisions": 0,
+      "min_clearance_m": 0.337,
+      "min_clearance_at": [
+        -2.37,
+        2.06
+      ],
+      "time_s": 34.14,
+      "distance_m": 16.233,
+      "mean_speed_mps": 0.476,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.626,
+      "path_efficiency": 0.839,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.024,
+      "vision_range_p95_m": 0.094,
+      "vision_range_bias_m": 0.021,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.028,
+        "4-6m": 0.068
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0004,
+      "vision_samples": 10185,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -54.7,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:55:19"
+    },
+    {
+      "run": 12,
+      "seed": 12,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.043,
+      "collisions": 0,
+      "min_clearance_m": 0.321,
+      "min_clearance_at": [
+        -3.6,
+        -1.19
+      ],
+      "time_s": 31.35,
+      "distance_m": 14.875,
+      "mean_speed_mps": 0.474,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.557,
+      "path_efficiency": 0.911,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.027,
+      "vision_range_p95_m": 0.107,
+      "vision_range_bias_m": 0.023,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.008,
+        "2-4m": 0.03,
+        "4-6m": 0.077
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 8858,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 88.5,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:55:53"
+    },
+    {
+      "run": 13,
+      "seed": 13,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.037,
+      "collisions": 0,
+      "min_clearance_m": 0.284,
+      "min_clearance_at": [
+        1.09,
+        1.23
+      ],
+      "time_s": 30.96,
+      "distance_m": 14.637,
+      "mean_speed_mps": 0.473,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.691,
+      "path_efficiency": 0.935,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.031,
+      "vision_range_p95_m": 0.122,
+      "vision_range_bias_m": 0.026,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.009,
+        "2-4m": 0.028,
+        "4-6m": 0.08
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 9124,
+      "plans": 5,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 73.0,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:56:27"
+    },
+    {
+      "run": 14,
+      "seed": 14,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.047,
+      "collisions": 0,
+      "min_clearance_m": 0.28,
+      "min_clearance_at": [
+        0.55,
+        1.05
+      ],
+      "time_s": 33.15,
+      "distance_m": 15.782,
+      "mean_speed_mps": 0.476,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.389,
+      "path_efficiency": 0.848,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.032,
+      "vision_range_p95_m": 0.12,
+      "vision_range_bias_m": 0.028,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.009,
+        "2-4m": 0.03,
+        "4-6m": 0.083
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0002,
+      "vision_samples": 9367,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 138.5,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:57:03"
+    },
+    {
+      "run": 15,
+      "seed": 15,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.036,
+      "collisions": 0,
+      "min_clearance_m": 0.347,
+      "min_clearance_at": [
+        2.77,
+        1.83
+      ],
+      "time_s": 35.73,
+      "distance_m": 16.808,
+      "mean_speed_mps": 0.47,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.893,
+      "path_efficiency": 0.827,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.03,
+      "vision_range_p95_m": 0.114,
+      "vision_range_bias_m": 0.025,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.008,
+        "2-4m": 0.033,
+        "4-6m": 0.077
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0011,
+      "vision_samples": 10074,
+      "plans": 9,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 84.2,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:57:42"
+    },
+    {
+      "run": 16,
+      "seed": 16,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.032,
+      "collisions": 0,
+      "min_clearance_m": 0.431,
+      "min_clearance_at": [
+        -4.5,
+        -0.31
+      ],
+      "time_s": 33.0,
+      "distance_m": 15.676,
+      "mean_speed_mps": 0.475,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.522,
+      "path_efficiency": 0.863,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.026,
+      "vision_range_p95_m": 0.107,
+      "vision_range_bias_m": 0.021,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.029,
+        "4-6m": 0.075
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 9675,
+      "plans": 4,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 101.6,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:58:17"
+    },
+    {
+      "run": 17,
+      "seed": 17,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.034,
+      "collisions": 0,
+      "min_clearance_m": 0.329,
+      "min_clearance_at": [
+        4.44,
+        -0.21
+      ],
+      "time_s": 31.94,
+      "distance_m": 15.158,
+      "mean_speed_mps": 0.475,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.612,
+      "path_efficiency": 0.898,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.025,
+      "vision_range_p95_m": 0.095,
+      "vision_range_bias_m": 0.019,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.029,
+        "4-6m": 0.072
+      },
+      "vision_detection_rate": 0.9998,
+      "vision_phantom_rate": 0.0011,
+      "vision_samples": 9492,
+      "plans": 7,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 8.2,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:58:52"
+    },
+    {
+      "run": 18,
+      "seed": 18,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.033,
+      "collisions": 0,
+      "min_clearance_m": 0.165,
+      "min_clearance_at": [
+        -2.16,
+        -3.91
+      ],
+      "time_s": 35.94,
+      "distance_m": 16.697,
+      "mean_speed_mps": 0.465,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.535,
+      "path_efficiency": 0.811,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.022,
+      "vision_range_p95_m": 0.091,
+      "vision_range_bias_m": 0.018,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.006,
+        "2-4m": 0.028,
+        "4-6m": 0.069
+      },
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0007,
+      "vision_samples": 10484,
+      "plans": 9,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": 131.6,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T14:59:31"
+    },
+    {
+      "run": 19,
+      "seed": 19,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.033,
+      "collisions": 0,
+      "min_clearance_m": 0.402,
+      "min_clearance_at": [
+        -4.75,
+        0.79
+      ],
+      "time_s": 33.94,
+      "distance_m": 16.242,
+      "mean_speed_mps": 0.479,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.455,
+      "path_efficiency": 0.828,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.023,
+      "vision_range_p95_m": 0.093,
+      "vision_range_bias_m": 0.019,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.007,
+        "2-4m": 0.028,
+        "4-6m": 0.071
+      },
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0001,
+      "vision_samples": 9664,
+      "plans": 8,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -36.4,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T15:00:08"
+    },
+    {
+      "run": 20,
+      "seed": 20,
+      "scene": "blocks",
+      "success": true,
+      "goal_reached": true,
+      "reason": "goal reached",
+      "num_obstacles": 22,
+      "final_error_m": 0.035,
+      "collisions": 0,
+      "min_clearance_m": 0.333,
+      "min_clearance_at": [
+        2.73,
+        0.18
+      ],
+      "time_s": 31.54,
+      "distance_m": 14.95,
+      "mean_speed_mps": 0.474,
+      "max_speed_mps": 0.5,
+      "reference_path_m": 13.904,
+      "path_efficiency": 0.93,
+      "total_rotation_deg": 0.0,
+      "vision_range_mae_m": 0.027,
+      "vision_range_p95_m": 0.113,
+      "vision_range_bias_m": 0.023,
+      "vision_mae_by_range_m": {
+        "0-2m": 0.006,
+        "2-4m": 0.027,
+        "4-6m": 0.077
+      },
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0006,
+      "vision_samples": 9097,
+      "plans": 8,
+      "start": [
+        -5.8,
+        -3.2
+      ],
+      "start_yaw_deg": -138.9,
+      "goal": [
+        5.8,
+        3.2
+      ],
+      "timestamp": "2026-10-01T15:00:43"
+    }
+  ]
+}

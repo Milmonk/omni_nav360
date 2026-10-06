@@ -1,0 +1,94 @@
+# Parameters of the 360-degree visual navigation stack (omni_nav360).
+# Geometry values must match urdf/omni_robot.urdf.xacro.
+
+panorama_stitcher:
+  ros__parameters:
+    camera_names: [front, left, back, right]
+    camera_namespace: /omni_camera
+    rig_frame: omni_camera_link
+    panorama_width: 1440            # 0.25 deg per pixel
+    elevation_max_deg: 15.0
+    elevation_min_deg: -75.0
+    sync_slop: 0.02                 # [s]
+
+obstacle_detector:
+  ros__parameters:
+    panorama_topic: /omni_camera/image_raw
+    scan_frame: base_link
+    panorama_width: 1440
+    elevation_max_deg: 15.0
+    elevation_min_deg: -75.0
+    camera_height: 0.75             # optical centre above the floor [m]
+    body_radius: 0.22
+    body_height: 0.215
+    max_range: 6.0                  # [m]
+    num_beams: 360                  # 1 deg per beam
+    min_run: 4                      # obstacle must cover >= 4 rows (1 deg)
+    chroma_threshold: 13.0          # CIE-Lab chroma distance to the floor model
+    lightness_threshold: 28.0       # CIE-Lab lightness distance to the floor model
+    floor_learning_rate: 0.03
+    publish_debug_images: true
+    debug_every_n: 2
+    birdseye_half_extent: 4.0       # [m]
+    birdseye_size: 480              # [px]
+
+occupancy_mapper:
+  ros__parameters:
+    scan_topic: /omni_camera/scan
+    map_frame: map
+    resolution: 0.05                # [m/cell]
+    size_x: 17.0                    # [m] centred at the world origin
+    size_y: 12.0
+    trusted_range: 4.5              # monocular ranging is used up to this distance [m]
+    log_odds_occupied: 0.9
+    log_odds_free: -0.35
+    publish_period: 0.5             # [s]
+
+global_planner:
+  ros__parameters:
+    map_frame: map
+    robot_frame: base_link
+    robot_radius: 0.22
+    safety_margin: 0.12             # preferred clearance of the robot body [m]
+    min_margin: 0.04                # never closer than this (lethal zone) [m]
+    narrow_cost: 40.0               # cost inside the narrow zone between the two margins
+    cost_scale: 6.0                 # obstacle proximity cost
+    cost_decay: 0.3                 # [m]
+    planning_resolution: 0.1        # [m]
+    occupied_threshold: 65          # occupancy probability [%]
+    unknown_cost: 0.4               # unexplored cells are allowed but slightly penalised
+    replan_period: 1.0              # [s]
+    goal_tolerance: 0.05            # [m] the run ends when the robot is this close
+    path_spacing: 0.1               # [m]
+    switch_ratio: 0.85              # adopt a new path only if 15 % cheaper (hysteresis)
+
+holonomic_controller:
+  ros__parameters:
+    rate: 20.0                      # [Hz]
+    map_frame: map
+    robot_frame: base_link
+    heading_mode: fixed             # fixed = never rotate | face_motion
+    heading_gain: 1.5
+    max_angular_speed: 1.0
+    scan_timeout: 0.6               # [s] stop if the camera scan is older (fail-safe)
+    safety_range: 1.5               # obstacle points considered by the safety filter [m]
+    max_speed: 0.5                  # [m/s]
+    max_accel: 0.8                  # [m/s^2]
+    lookahead: 0.6                  # [m]
+    goal_tolerance: 0.03            # [m]
+    approach_gain: 0.9
+    robot_radius: 0.22
+    stop_distance: 0.1              # [m]
+    influence_distance: 0.45        # [m]
+    repulsion_gain: 0.06
+    brake_decel: 0.6                # [m/s^2]
+    corridor_margin: 0.06           # [m]
+
+mission_supervisor:
+  ros__parameters:
+    robot_radius: 0.22
+    mission_timeout: 180.0          # [s] simulated time per run
+    vision_eval_period: 1.0         # [s] how often the vision is compared with the truth
+    map_frame: map
+    world_name: nav360_world        # Gazebo world (for re-arranging it between runs)
+    robot_model: omni_bot

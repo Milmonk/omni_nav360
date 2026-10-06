@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+install/
+log/
+
+# interné poznámky (iba lokálne, nie na GitHub)
+obhajoba/poznamky.md
+porovnanie.txt
