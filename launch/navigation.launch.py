@@ -16,6 +16,7 @@ from launch.events import Shutdown
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
+from omni_nav360.core.geometry import DEFAULT_GOAL
 
 
 def generate_launch_description():
@@ -40,8 +41,8 @@ def generate_launch_description():
         DeclareLaunchArgument('params_file', default_value=os.path.join(share, 'config',
                                                                         'nav360.yaml')),
         DeclareLaunchArgument('use_sim_time', default_value='true'),
-        DeclareLaunchArgument('goal_x', default_value='5.8'),
-        DeclareLaunchArgument('goal_y', default_value='3.2'),
+        DeclareLaunchArgument('goal_x', default_value=str(DEFAULT_GOAL[0])),
+        DeclareLaunchArgument('goal_y', default_value=str(DEFAULT_GOAL[1])),
         DeclareLaunchArgument('world_description', default_value='',
                               description='YAML of the generated world (evaluation only)'),
         DeclareLaunchArgument('results_dir',

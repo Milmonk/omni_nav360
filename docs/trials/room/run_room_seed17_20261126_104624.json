@@ -1,0 +1,45 @@
+{
+  "run": 17,
+  "seed": 17,
+  "scene": "room",
+  "success": true,
+  "goal_reached": true,
+  "reason": "goal reached",
+  "num_obstacles": 34,
+  "final_error_m": 0.04,
+  "collisions": 0,
+  "min_clearance_m": 0.194,
+  "min_clearance_at": [
+    4.57,
+    3.34
+  ],
+  "time_s": 43.74,
+  "distance_m": 20.825,
+  "mean_speed_mps": 0.476,
+  "max_speed_mps": 0.5,
+  "reference_path_m": 18.076,
+  "path_efficiency": 0.868,
+  "total_rotation_deg": 0.0,
+  "vision_range_mae_m": 0.019,
+  "vision_range_p95_m": 0.078,
+  "vision_range_bias_m": 0.015,
+  "vision_mae_by_range_m": {
+    "0-2m": 0.005,
+    "2-4m": 0.02,
+    "4-6m": 0.054
+  },
+  "vision_detection_rate": 0.9998,
+  "vision_phantom_rate": 0.0007,
+  "vision_samples": 12985,
+  "plans": 12,
+  "start": [
+    -7.8,
+    -4.2
+  ],
+  "start_yaw_deg": -23.5,
+  "goal": [
+    7.8,
+    4.2
+  ],
+  "timestamp": "2026-11-26T10:59:51"
+}

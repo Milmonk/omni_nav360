@@ -5,7 +5,7 @@ Examples::
 
     ros2 launch omni_nav360 bringup.launch.py                      # furnished room, 3 runs
     ros2 launch omni_nav360 bringup.launch.py seed:=42 runs:=10
-    ros2 launch omni_nav360 bringup.launch.py scene:=blocks obstacles:=26
+    ros2 launch omni_nav360 bringup.launch.py scene:=blocks obstacles:=50
     ros2 launch omni_nav360 bringup.launch.py start_yaw:=3.14159   # robot faces away from goal
     ros2 launch omni_nav360 bringup.launch.py headless:=true rviz:=false auto_exit:=true
 """
@@ -22,7 +22,7 @@ from launch.event_handlers import OnShutdown
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
-from omni_nav360.core.geometry import Arena
+from omni_nav360.core.geometry import Arena, DEFAULT_ARENA_SIZE, DEFAULT_GOAL, DEFAULT_START
 from omni_nav360.core.world_gen import generate_world, ROBOT_SPAWN_Z, write_world
 import xacro
 
@@ -123,14 +123,14 @@ def generate_launch_description():
                               description='Runs per launch, each with a new random layout'),
         DeclareLaunchArgument('obstacles', default_value='',
                               description='Pieces per layout (empty = scene default)'),
-        DeclareLaunchArgument('arena_length', default_value='14.0'),
-        DeclareLaunchArgument('arena_width', default_value='9.0'),
-        DeclareLaunchArgument('start_x', default_value='-5.8'),
-        DeclareLaunchArgument('start_y', default_value='-3.2'),
+        DeclareLaunchArgument('arena_length', default_value=str(DEFAULT_ARENA_SIZE[0])),
+        DeclareLaunchArgument('arena_width', default_value=str(DEFAULT_ARENA_SIZE[1])),
+        DeclareLaunchArgument('start_x', default_value=str(DEFAULT_START[0])),
+        DeclareLaunchArgument('start_y', default_value=str(DEFAULT_START[1])),
         DeclareLaunchArgument('start_yaw', default_value='random',
                               description='Start heading: random | radians'),
-        DeclareLaunchArgument('goal_x', default_value='5.8'),
-        DeclareLaunchArgument('goal_y', default_value='3.2'),
+        DeclareLaunchArgument('goal_x', default_value=str(DEFAULT_GOAL[0])),
+        DeclareLaunchArgument('goal_y', default_value=str(DEFAULT_GOAL[1])),
         DeclareLaunchArgument('headless', default_value='false',
                               description='Run Gazebo without GUI (server + offscreen rendering)'),
         DeclareLaunchArgument('rviz', default_value='true'),

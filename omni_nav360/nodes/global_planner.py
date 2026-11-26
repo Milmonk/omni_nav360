@@ -26,6 +26,7 @@ import time
 from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import OccupancyGrid, Path
 import numpy as np
+from omni_nav360.core.geometry import DEFAULT_GOAL
 from omni_nav360.core.planning import (build_costmap, densify, downsample_occupancy, GridSpec,
                                        path_length, plan, polyline_cost)
 from omni_nav360.ros_utils import spin_node
@@ -40,8 +41,8 @@ class GlobalPlannerNode(Node):
 
     def __init__(self):
         super().__init__('global_planner')
-        self.declare_parameter('goal_x', 5.8)
-        self.declare_parameter('goal_y', 3.2)
+        self.declare_parameter('goal_x', DEFAULT_GOAL[0])
+        self.declare_parameter('goal_y', DEFAULT_GOAL[1])
         self.declare_parameter('autostart', True)       # drive to (goal_x, goal_y) at start-up
         self.declare_parameter('map_frame', 'map')
         self.declare_parameter('robot_frame', 'base_link')

@@ -80,12 +80,18 @@ def min_signed_distance(obstacles: Sequence[Obstacle], px, py):
     return result
 
 
+# Default arena and mission: start and goal in opposite corners, 1.2 m / 1.3 m from the walls.
+DEFAULT_ARENA_SIZE = (18.0, 11.0)          # length (x) x width (y) [m]
+DEFAULT_START = (-7.8, -4.2)
+DEFAULT_GOAL = (7.8, 4.2)
+
+
 @dataclass
 class Arena:
     """Rectangular arena centred at the world origin."""
 
-    length: float = 14.0            # along world x [m]
-    width: float = 9.0              # along world y [m]
+    length: float = DEFAULT_ARENA_SIZE[0]   # along world x [m]
+    width: float = DEFAULT_ARENA_SIZE[1]    # along world y [m]
     wall_height: float = 1.0
     wall_thickness: float = 0.2
     wall_color: Tuple[float, float, float] = (0.22, 0.30, 0.48)

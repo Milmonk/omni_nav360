@@ -20,7 +20,7 @@ def test_same_seed_same_world():
     assert [o.to_dict() for o in a.obstacles] != [o.to_dict() for o in c.obstacles]
 
 
-@pytest.mark.parametrize('scene, count', [('room', 14), ('blocks', 22)])
+@pytest.mark.parametrize('scene, count', [('room', 34), ('blocks', 44)])
 @pytest.mark.parametrize('seed', [1, 2, 3, 11, 42])
 def test_world_is_traversable_and_challenging(scene, count, seed):
     w = generate_world(seed, scene=scene)

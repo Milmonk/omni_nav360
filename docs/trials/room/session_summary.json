@@ -4,14 +4,14 @@
     "successes": 20,
     "success_rate_percent": 100.0,
     "collisions": 0,
-    "min_clearance_m": 0.184,
-    "mean_min_clearance_m": 0.433,
-    "mean_time_s": 32.546,
-    "mean_path_efficiency": 0.886,
-    "mean_speed_mps": 0.476,
+    "min_clearance_m": 0.162,
+    "mean_min_clearance_m": 0.263,
+    "mean_time_s": 44.73,
+    "mean_path_efficiency": 0.85,
+    "mean_speed_mps": 0.479,
     "mean_final_error_m": 0.04,
     "max_total_rotation_deg": 0.0,
-    "vision_range_mae_m": 0.018,
+    "vision_range_mae_m": 0.017,
     "vision_detection_rate": 1.0,
     "vision_phantom_rate": 0.001
   },
@@ -23,43 +23,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.035,
+      "num_obstacles": 34,
+      "final_error_m": 0.048,
       "collisions": 0,
-      "min_clearance_m": 0.206,
+      "min_clearance_m": 0.293,
       "min_clearance_at": [
-        -4.24,
-        -2.06
+        -3.0,
+        1.57
       ],
-      "time_s": 33.36,
-      "distance_m": 15.868,
-      "mean_speed_mps": 0.476,
+      "time_s": 44.53,
+      "distance_m": 21.289,
+      "mean_speed_mps": 0.478,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.527,
-      "path_efficiency": 0.852,
+      "reference_path_m": 18.023,
+      "path_efficiency": 0.847,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.018,
-      "vision_range_p95_m": 0.067,
-      "vision_range_bias_m": 0.012,
+      "vision_range_mae_m": 0.02,
+      "vision_range_p95_m": 0.08,
+      "vision_range_bias_m": 0.015,
       "vision_mae_by_range_m": {
         "0-2m": 0.006,
-        "2-4m": 0.017,
-        "4-6m": 0.046
+        "2-4m": 0.02,
+        "4-6m": 0.048
       },
-      "vision_detection_rate": 0.9998,
-      "vision_phantom_rate": 0.0012,
-      "vision_samples": 9307,
-      "plans": 6,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 13241,
+      "plans": 12,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -42.7,
+      "start_yaw_deg": 158.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:37:28"
+      "timestamp": "2026-11-26T10:47:10"
     },
     {
       "run": 2,
@@ -68,43 +68,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.036,
+      "num_obstacles": 34,
+      "final_error_m": 0.031,
       "collisions": 0,
-      "min_clearance_m": 0.447,
+      "min_clearance_m": 0.285,
       "min_clearance_at": [
-        -4.53,
-        -1.4
+        6.33,
+        3.01
       ],
-      "time_s": 30.34,
-      "distance_m": 14.421,
-      "mean_speed_mps": 0.475,
+      "time_s": 42.73,
+      "distance_m": 20.512,
+      "mean_speed_mps": 0.48,
       "max_speed_mps": 0.5,
-      "reference_path_m": 14.11,
-      "path_efficiency": 0.978,
+      "reference_path_m": 18.558,
+      "path_efficiency": 0.905,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.02,
-      "vision_range_p95_m": 0.079,
-      "vision_range_bias_m": 0.015,
+      "vision_range_mae_m": 0.017,
+      "vision_range_p95_m": 0.067,
+      "vision_range_bias_m": 0.011,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
-        "2-4m": 0.019,
-        "4-6m": 0.048
+        "0-2m": 0.006,
+        "2-4m": 0.017,
+        "4-6m": 0.049
       },
-      "vision_detection_rate": 0.9999,
-      "vision_phantom_rate": 0.0007,
-      "vision_samples": 8067,
-      "plans": 2,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0014,
+      "vision_samples": 12734,
+      "plans": 11,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 150.3,
+      "start_yaw_deg": 73.8,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:38:01"
+      "timestamp": "2026-11-26T10:47:56"
     },
     {
       "run": 3,
@@ -113,43 +113,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.039,
+      "num_obstacles": 34,
+      "final_error_m": 0.047,
       "collisions": 0,
-      "min_clearance_m": 0.385,
+      "min_clearance_m": 0.262,
       "min_clearance_at": [
-        4.07,
-        3.72
+        -1.42,
+        3.99
       ],
-      "time_s": 30.36,
-      "distance_m": 14.434,
-      "mean_speed_mps": 0.475,
+      "time_s": 44.54,
+      "distance_m": 21.468,
+      "mean_speed_mps": 0.482,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.705,
-      "path_efficiency": 0.949,
+      "reference_path_m": 18.219,
+      "path_efficiency": 0.849,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.018,
-      "vision_range_p95_m": 0.072,
-      "vision_range_bias_m": 0.012,
+      "vision_range_mae_m": 0.016,
+      "vision_range_p95_m": 0.067,
+      "vision_range_bias_m": 0.011,
       "vision_mae_by_range_m": {
-        "0-2m": 0.004,
-        "2-4m": 0.021,
-        "4-6m": 0.045
+        "0-2m": 0.005,
+        "2-4m": 0.018,
+        "4-6m": 0.047
       },
-      "vision_detection_rate": 0.9999,
-      "vision_phantom_rate": 0.0009,
-      "vision_samples": 8126,
-      "plans": 5,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0005,
+      "vision_samples": 13583,
+      "plans": 9,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 118.5,
+      "start_yaw_deg": 145.3,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:38:34"
+      "timestamp": "2026-11-26T10:48:43"
     },
     {
       "run": 4,
@@ -158,43 +158,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.042,
+      "num_obstacles": 34,
+      "final_error_m": 0.033,
       "collisions": 0,
-      "min_clearance_m": 0.393,
+      "min_clearance_m": 0.328,
       "min_clearance_at": [
-        -0.99,
-        -2.52
+        5.02,
+        4.85
       ],
-      "time_s": 29.13,
-      "distance_m": 13.841,
-      "mean_speed_mps": 0.475,
+      "time_s": 40.51,
+      "distance_m": 19.456,
+      "mean_speed_mps": 0.48,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.577,
-      "path_efficiency": 0.981,
+      "reference_path_m": 17.946,
+      "path_efficiency": 0.922,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.021,
-      "vision_range_p95_m": 0.08,
-      "vision_range_bias_m": 0.015,
+      "vision_range_mae_m": 0.018,
+      "vision_range_p95_m": 0.072,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.006,
+        "0-2m": 0.005,
         "2-4m": 0.02,
-        "4-6m": 0.05
+        "4-6m": 0.052
       },
       "vision_detection_rate": 0.9999,
-      "vision_phantom_rate": 0.0007,
-      "vision_samples": 7576,
-      "plans": 1,
+      "vision_phantom_rate": 0.0006,
+      "vision_samples": 11597,
+      "plans": 5,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 164.1,
+      "start_yaw_deg": 73.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:39:06"
+      "timestamp": "2026-11-26T10:49:27"
     },
     {
       "run": 5,
@@ -203,43 +203,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.035,
+      "num_obstacles": 34,
+      "final_error_m": 0.04,
       "collisions": 0,
-      "min_clearance_m": 0.394,
+      "min_clearance_m": 0.162,
       "min_clearance_at": [
-        -1.87,
-        1.65
+        -6.08,
+        -0.93
       ],
-      "time_s": 30.75,
-      "distance_m": 14.598,
-      "mean_speed_mps": 0.475,
+      "time_s": 45.9,
+      "distance_m": 21.907,
+      "mean_speed_mps": 0.477,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.589,
-      "path_efficiency": 0.931,
+      "reference_path_m": 18.156,
+      "path_efficiency": 0.829,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.02,
+      "vision_range_mae_m": 0.019,
       "vision_range_p95_m": 0.081,
-      "vision_range_bias_m": 0.015,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
-        "2-4m": 0.019,
-        "4-6m": 0.051
+        "0-2m": 0.004,
+        "2-4m": 0.02,
+        "4-6m": 0.056
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0012,
-      "vision_samples": 8120,
-      "plans": 6,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0013,
+      "vision_samples": 13899,
+      "plans": 16,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 88.7,
+      "start_yaw_deg": -6.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:39:39"
+      "timestamp": "2026-11-26T10:50:16"
     },
     {
       "run": 6,
@@ -248,43 +248,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.04,
+      "num_obstacles": 34,
+      "final_error_m": 0.034,
       "collisions": 0,
-      "min_clearance_m": 0.508,
+      "min_clearance_m": 0.209,
       "min_clearance_at": [
-        -0.26,
-        -3.51
+        8.47,
+        0.43
       ],
-      "time_s": 33.16,
-      "distance_m": 15.592,
-      "mean_speed_mps": 0.47,
+      "time_s": 50.11,
+      "distance_m": 24.084,
+      "mean_speed_mps": 0.481,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.628,
-      "path_efficiency": 0.874,
+      "reference_path_m": 18.135,
+      "path_efficiency": 0.753,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.02,
-      "vision_range_p95_m": 0.082,
-      "vision_range_bias_m": 0.015,
+      "vision_range_mae_m": 0.017,
+      "vision_range_p95_m": 0.065,
+      "vision_range_bias_m": 0.011,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
-        "2-4m": 0.019,
-        "4-6m": 0.051
+        "0-2m": 0.004,
+        "2-4m": 0.02,
+        "4-6m": 0.042
       },
-      "vision_detection_rate": 0.9998,
-      "vision_phantom_rate": 0.0008,
-      "vision_samples": 8618,
-      "plans": 8,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0006,
+      "vision_samples": 15141,
+      "plans": 15,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 105.7,
+      "start_yaw_deg": 90.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:40:15"
+      "timestamp": "2026-11-26T10:51:09"
     },
     {
       "run": 7,
@@ -293,43 +293,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.036,
+      "num_obstacles": 34,
+      "final_error_m": 0.034,
       "collisions": 0,
-      "min_clearance_m": 0.428,
+      "min_clearance_m": 0.292,
       "min_clearance_at": [
-        -2.69,
-        -3.68
+        6.6,
+        3.12
       ],
-      "time_s": 33.53,
-      "distance_m": 15.979,
-      "mean_speed_mps": 0.477,
+      "time_s": 43.52,
+      "distance_m": 20.895,
+      "mean_speed_mps": 0.48,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.561,
-      "path_efficiency": 0.849,
+      "reference_path_m": 18.237,
+      "path_efficiency": 0.873,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.017,
-      "vision_range_p95_m": 0.071,
-      "vision_range_bias_m": 0.013,
+      "vision_range_mae_m": 0.016,
+      "vision_range_p95_m": 0.064,
+      "vision_range_bias_m": 0.01,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
         "2-4m": 0.017,
-        "4-6m": 0.047
+        "4-6m": 0.051
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0002,
-      "vision_samples": 9174,
-      "plans": 4,
+      "vision_detection_rate": 0.9995,
+      "vision_phantom_rate": 0.001,
+      "vision_samples": 13043,
+      "plans": 12,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 93.4,
+      "start_yaw_deg": -69.1,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:40:52"
+      "timestamp": "2026-11-26T10:51:55"
     },
     {
       "run": 8,
@@ -338,43 +338,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.043,
+      "num_obstacles": 34,
+      "final_error_m": 0.04,
       "collisions": 0,
-      "min_clearance_m": 0.526,
+      "min_clearance_m": 0.274,
       "min_clearance_at": [
-        -4.11,
-        -2.09
+        1.76,
+        -0.78
       ],
-      "time_s": 33.55,
-      "distance_m": 16.048,
-      "mean_speed_mps": 0.478,
+      "time_s": 48.94,
+      "distance_m": 23.455,
+      "mean_speed_mps": 0.479,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.621,
-      "path_efficiency": 0.849,
+      "reference_path_m": 18.228,
+      "path_efficiency": 0.777,
       "total_rotation_deg": 0.0,
       "vision_range_mae_m": 0.016,
-      "vision_range_p95_m": 0.061,
+      "vision_range_p95_m": 0.066,
       "vision_range_bias_m": 0.011,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
-        "2-4m": 0.017,
-        "4-6m": 0.043
+        "2-4m": 0.018,
+        "4-6m": 0.051
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0007,
-      "vision_samples": 9115,
-      "plans": 5,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0006,
+      "vision_samples": 14659,
+      "plans": 12,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -49.7,
+      "start_yaw_deg": 61.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:41:28"
+      "timestamp": "2026-11-26T10:52:47"
     },
     {
       "run": 9,
@@ -383,43 +383,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.037,
+      "num_obstacles": 34,
+      "final_error_m": 0.046,
       "collisions": 0,
-      "min_clearance_m": 0.639,
+      "min_clearance_m": 0.272,
       "min_clearance_at": [
-        1.77,
-        -3.47
+        5.37,
+        2.51
       ],
-      "time_s": 36.16,
-      "distance_m": 17.338,
-      "mean_speed_mps": 0.479,
+      "time_s": 42.71,
+      "distance_m": 20.276,
+      "mean_speed_mps": 0.475,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.586,
-      "path_efficiency": 0.784,
+      "reference_path_m": 18.046,
+      "path_efficiency": 0.89,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.015,
-      "vision_range_p95_m": 0.062,
-      "vision_range_bias_m": 0.01,
+      "vision_range_mae_m": 0.018,
+      "vision_range_p95_m": 0.067,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.004,
-        "2-4m": 0.017,
-        "4-6m": 0.047
+        "0-2m": 0.005,
+        "2-4m": 0.021,
+        "4-6m": 0.048
       },
       "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0005,
-      "vision_samples": 10135,
-      "plans": 6,
+      "vision_phantom_rate": 0.0011,
+      "vision_samples": 13272,
+      "plans": 13,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -60.0,
+      "start_yaw_deg": 81.2,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:42:07"
+      "timestamp": "2026-11-26T10:53:33"
     },
     {
       "run": 10,
@@ -428,43 +428,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.045,
+      "num_obstacles": 34,
+      "final_error_m": 0.047,
       "collisions": 0,
-      "min_clearance_m": 0.701,
+      "min_clearance_m": 0.214,
       "min_clearance_at": [
-        -3.31,
-        0.64
+        6.43,
+        0.4
       ],
-      "time_s": 33.56,
-      "distance_m": 16.029,
-      "mean_speed_mps": 0.478,
+      "time_s": 43.54,
+      "distance_m": 20.731,
+      "mean_speed_mps": 0.476,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.48,
-      "path_efficiency": 0.841,
+      "reference_path_m": 18.122,
+      "path_efficiency": 0.874,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.02,
-      "vision_range_p95_m": 0.077,
-      "vision_range_bias_m": 0.015,
+      "vision_range_mae_m": 0.018,
+      "vision_range_p95_m": 0.073,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
         "2-4m": 0.02,
-        "4-6m": 0.05
+        "4-6m": 0.055
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0004,
-      "vision_samples": 8964,
-      "plans": 2,
+      "vision_detection_rate": 0.9998,
+      "vision_phantom_rate": 0.0013,
+      "vision_samples": 13263,
+      "plans": 12,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -132.4,
+      "start_yaw_deg": 21.1,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:42:44"
+      "timestamp": "2026-11-26T10:54:19"
     },
     {
       "run": 11,
@@ -473,43 +473,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.046,
+      "num_obstacles": 34,
+      "final_error_m": 0.041,
       "collisions": 0,
-      "min_clearance_m": 0.441,
+      "min_clearance_m": 0.209,
       "min_clearance_at": [
-        -3.55,
-        -0.33
+        -3.34,
+        -2.41
       ],
-      "time_s": 29.54,
-      "distance_m": 14.05,
-      "mean_speed_mps": 0.476,
+      "time_s": 43.73,
+      "distance_m": 20.768,
+      "mean_speed_mps": 0.475,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.578,
-      "path_efficiency": 0.966,
+      "reference_path_m": 18.351,
+      "path_efficiency": 0.884,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.018,
-      "vision_range_p95_m": 0.068,
-      "vision_range_bias_m": 0.014,
+      "vision_range_mae_m": 0.017,
+      "vision_range_p95_m": 0.069,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
+        "0-2m": 0.006,
         "2-4m": 0.018,
-        "4-6m": 0.046
+        "4-6m": 0.049
       },
-      "vision_detection_rate": 0.9997,
-      "vision_phantom_rate": 0.0005,
-      "vision_samples": 7995,
-      "plans": 3,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0012,
+      "vision_samples": 13374,
+      "plans": 13,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -179.2,
+      "start_yaw_deg": -133.3,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:43:16"
+      "timestamp": "2026-11-26T10:55:06"
     },
     {
       "run": 12,
@@ -518,43 +518,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.038,
+      "num_obstacles": 34,
+      "final_error_m": 0.042,
       "collisions": 0,
-      "min_clearance_m": 0.194,
+      "min_clearance_m": 0.215,
       "min_clearance_at": [
-        6.44,
-        1.34
+        0.71,
+        4.96
       ],
-      "time_s": 33.54,
-      "distance_m": 15.913,
-      "mean_speed_mps": 0.475,
+      "time_s": 45.91,
+      "distance_m": 21.922,
+      "mean_speed_mps": 0.478,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.764,
-      "path_efficiency": 0.865,
+      "reference_path_m": 18.26,
+      "path_efficiency": 0.833,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.017,
-      "vision_range_p95_m": 0.071,
-      "vision_range_bias_m": 0.012,
+      "vision_range_mae_m": 0.015,
+      "vision_range_p95_m": 0.061,
+      "vision_range_bias_m": 0.009,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
+        "0-2m": 0.004,
         "2-4m": 0.018,
         "4-6m": 0.05
       },
-      "vision_detection_rate": 0.9998,
+      "vision_detection_rate": 1.0,
       "vision_phantom_rate": 0.0008,
-      "vision_samples": 9241,
-      "plans": 9,
+      "vision_samples": 13958,
+      "plans": 14,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 77.5,
+      "start_yaw_deg": -138.1,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:43:53"
+      "timestamp": "2026-11-26T10:55:55"
     },
     {
       "run": 13,
@@ -563,43 +563,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.048,
+      "num_obstacles": 34,
+      "final_error_m": 0.039,
       "collisions": 0,
-      "min_clearance_m": 0.51,
+      "min_clearance_m": 0.29,
       "min_clearance_at": [
-        2.97,
-        3.39
+        3.45,
+        3.72
       ],
-      "time_s": 31.36,
-      "distance_m": 14.982,
-      "mean_speed_mps": 0.478,
+      "time_s": 47.71,
+      "distance_m": 22.732,
+      "mean_speed_mps": 0.476,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.89,
-      "path_efficiency": 0.927,
+      "reference_path_m": 17.908,
+      "path_efficiency": 0.788,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.019,
-      "vision_range_p95_m": 0.077,
-      "vision_range_bias_m": 0.014,
+      "vision_range_mae_m": 0.016,
+      "vision_range_p95_m": 0.065,
+      "vision_range_bias_m": 0.01,
       "vision_mae_by_range_m": {
-        "0-2m": 0.004,
-        "2-4m": 0.019,
-        "4-6m": 0.052
+        "0-2m": 0.005,
+        "2-4m": 0.017,
+        "4-6m": 0.049
       },
       "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0008,
-      "vision_samples": 8601,
-      "plans": 2,
+      "vision_phantom_rate": 0.001,
+      "vision_samples": 14450,
+      "plans": 11,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 162.6,
+      "start_yaw_deg": -67.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:44:27"
+      "timestamp": "2026-11-26T10:56:46"
     },
     {
       "run": 14,
@@ -608,43 +608,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.046,
+      "num_obstacles": 34,
+      "final_error_m": 0.037,
       "collisions": 0,
-      "min_clearance_m": 0.371,
+      "min_clearance_m": 0.358,
       "min_clearance_at": [
-        -2.2,
-        3.78
+        4.33,
+        1.24
       ],
-      "time_s": 34.13,
-      "distance_m": 16.346,
-      "mean_speed_mps": 0.479,
+      "time_s": 40.51,
+      "distance_m": 19.523,
+      "mean_speed_mps": 0.482,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.602,
-      "path_efficiency": 0.832,
+      "reference_path_m": 17.985,
+      "path_efficiency": 0.921,
       "total_rotation_deg": 0.0,
       "vision_range_mae_m": 0.016,
-      "vision_range_p95_m": 0.065,
-      "vision_range_bias_m": 0.01,
+      "vision_range_p95_m": 0.067,
+      "vision_range_bias_m": 0.011,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
         "2-4m": 0.017,
-        "4-6m": 0.047
+        "4-6m": 0.048
       },
-      "vision_detection_rate": 0.9997,
-      "vision_phantom_rate": 0.0008,
-      "vision_samples": 9648,
-      "plans": 5,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0009,
+      "vision_samples": 12144,
+      "plans": 9,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 131.2,
+      "start_yaw_deg": 132.7,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:45:04"
+      "timestamp": "2026-11-26T10:57:29"
     },
     {
       "run": 15,
@@ -653,43 +653,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.044,
+      "num_obstacles": 34,
+      "final_error_m": 0.035,
       "collisions": 0,
-      "min_clearance_m": 0.623,
+      "min_clearance_m": 0.225,
       "min_clearance_at": [
-        -3.3,
-        -3.47
+        5.87,
+        3.75
       ],
-      "time_s": 29.74,
-      "distance_m": 14.139,
-      "mean_speed_mps": 0.475,
+      "time_s": 45.72,
+      "distance_m": 21.862,
+      "mean_speed_mps": 0.478,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.641,
-      "path_efficiency": 0.965,
+      "reference_path_m": 18.237,
+      "path_efficiency": 0.834,
       "total_rotation_deg": 0.0,
       "vision_range_mae_m": 0.018,
-      "vision_range_p95_m": 0.071,
-      "vision_range_bias_m": 0.013,
+      "vision_range_p95_m": 0.07,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.004,
-        "2-4m": 0.017,
-        "4-6m": 0.046
+        "0-2m": 0.005,
+        "2-4m": 0.019,
+        "4-6m": 0.047
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0007,
-      "vision_samples": 8054,
-      "plans": 3,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0005,
+      "vision_samples": 13704,
+      "plans": 13,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 121.2,
+      "start_yaw_deg": 168.4,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:45:36"
+      "timestamp": "2026-11-26T10:58:18"
     },
     {
       "run": 16,
@@ -698,43 +698,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.046,
+      "num_obstacles": 34,
+      "final_error_m": 0.033,
       "collisions": 0,
-      "min_clearance_m": 0.477,
+      "min_clearance_m": 0.342,
       "min_clearance_at": [
-        -2.62,
-        2.08
+        2.8,
+        0.92
       ],
-      "time_s": 31.74,
-      "distance_m": 15.164,
-      "mean_speed_mps": 0.478,
+      "time_s": 43.52,
+      "distance_m": 20.909,
+      "mean_speed_mps": 0.48,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.848,
-      "path_efficiency": 0.913,
+      "reference_path_m": 17.943,
+      "path_efficiency": 0.858,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.016,
-      "vision_range_p95_m": 0.067,
+      "vision_range_mae_m": 0.019,
+      "vision_range_p95_m": 0.075,
       "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
-        "2-4m": 0.019,
-        "4-6m": 0.047
+        "2-4m": 0.02,
+        "4-6m": 0.055
       },
-      "vision_detection_rate": 0.9998,
-      "vision_phantom_rate": 0.0003,
-      "vision_samples": 9117,
-      "plans": 3,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0013,
+      "vision_samples": 13025,
+      "plans": 10,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 177.6,
+      "start_yaw_deg": 61.3,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:46:11"
+      "timestamp": "2026-11-26T10:59:04"
     },
     {
       "run": 17,
@@ -743,43 +743,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.038,
+      "num_obstacles": 34,
+      "final_error_m": 0.04,
       "collisions": 0,
-      "min_clearance_m": 0.184,
+      "min_clearance_m": 0.194,
       "min_clearance_at": [
-        -0.27,
-        -1.36
+        4.57,
+        3.34
       ],
-      "time_s": 32.54,
-      "distance_m": 15.399,
-      "mean_speed_mps": 0.473,
+      "time_s": 43.74,
+      "distance_m": 20.825,
+      "mean_speed_mps": 0.476,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.581,
-      "path_efficiency": 0.882,
+      "reference_path_m": 18.076,
+      "path_efficiency": 0.868,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.018,
-      "vision_range_p95_m": 0.065,
-      "vision_range_bias_m": 0.01,
+      "vision_range_mae_m": 0.019,
+      "vision_range_p95_m": 0.078,
+      "vision_range_bias_m": 0.015,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
-        "2-4m": 0.017,
-        "4-6m": 0.059
+        "2-4m": 0.02,
+        "4-6m": 0.054
       },
-      "vision_detection_rate": 0.9999,
-      "vision_phantom_rate": 0.001,
-      "vision_samples": 9003,
-      "plans": 7,
+      "vision_detection_rate": 0.9998,
+      "vision_phantom_rate": 0.0007,
+      "vision_samples": 12985,
+      "plans": 12,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 92.8,
+      "start_yaw_deg": -23.5,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:46:46"
+      "timestamp": "2026-11-26T10:59:51"
     },
     {
       "run": 18,
@@ -788,43 +788,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.036,
+      "num_obstacles": 34,
+      "final_error_m": 0.047,
       "collisions": 0,
-      "min_clearance_m": 0.34,
+      "min_clearance_m": 0.242,
       "min_clearance_at": [
-        -1.59,
-        -3.82
+        -1.52,
+        3.79
       ],
-      "time_s": 30.94,
-      "distance_m": 14.672,
-      "mean_speed_mps": 0.474,
+      "time_s": 42.93,
+      "distance_m": 20.552,
+      "mean_speed_mps": 0.479,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.474,
-      "path_efficiency": 0.918,
+      "reference_path_m": 18.068,
+      "path_efficiency": 0.879,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.02,
-      "vision_range_p95_m": 0.079,
-      "vision_range_bias_m": 0.015,
+      "vision_range_mae_m": 0.017,
+      "vision_range_p95_m": 0.076,
+      "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
-        "0-2m": 0.005,
-        "2-4m": 0.019,
-        "4-6m": 0.051
+        "0-2m": 0.004,
+        "2-4m": 0.02,
+        "4-6m": 0.049
       },
-      "vision_detection_rate": 1.0,
+      "vision_detection_rate": 0.9999,
       "vision_phantom_rate": 0.0006,
-      "vision_samples": 8309,
-      "plans": 3,
+      "vision_samples": 12745,
+      "plans": 10,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 76.5,
+      "start_yaw_deg": -97.1,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:47:20"
+      "timestamp": "2026-11-26T11:00:36"
     },
     {
       "run": 19,
@@ -833,43 +833,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.047,
+      "num_obstacles": 34,
+      "final_error_m": 0.037,
       "collisions": 0,
-      "min_clearance_m": 0.515,
+      "min_clearance_m": 0.237,
       "min_clearance_at": [
-        0.51,
-        1.73
+        5.51,
+        4.9
       ],
-      "time_s": 35.54,
-      "distance_m": 16.858,
-      "mean_speed_mps": 0.474,
+      "time_s": 46.1,
+      "distance_m": 22.3,
+      "mean_speed_mps": 0.484,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.864,
-      "path_efficiency": 0.822,
+      "reference_path_m": 18.151,
+      "path_efficiency": 0.814,
       "total_rotation_deg": 0.0,
       "vision_range_mae_m": 0.017,
-      "vision_range_p95_m": 0.062,
+      "vision_range_p95_m": 0.073,
       "vision_range_bias_m": 0.012,
       "vision_mae_by_range_m": {
         "0-2m": 0.005,
-        "2-4m": 0.017,
-        "4-6m": 0.04
+        "2-4m": 0.022,
+        "4-6m": 0.049
       },
-      "vision_detection_rate": 0.9999,
-      "vision_phantom_rate": 0.0005,
-      "vision_samples": 9758,
-      "plans": 8,
+      "vision_detection_rate": 1.0,
+      "vision_phantom_rate": 0.0008,
+      "vision_samples": 13598,
+      "plans": 10,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": 23.3,
+      "start_yaw_deg": 149.9,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:47:59"
+      "timestamp": "2026-11-26T11:01:26"
     },
     {
       "run": 20,
@@ -878,43 +878,43 @@
       "success": true,
       "goal_reached": true,
       "reason": "goal reached",
-      "num_obstacles": 14,
-      "final_error_m": 0.033,
+      "num_obstacles": 34,
+      "final_error_m": 0.048,
       "collisions": 0,
-      "min_clearance_m": 0.383,
+      "min_clearance_m": 0.352,
       "min_clearance_at": [
-        6.25,
-        0.98
+        -3.3,
+        -2.51
       ],
-      "time_s": 37.96,
-      "distance_m": 18.203,
-      "mean_speed_mps": 0.48,
+      "time_s": 47.71,
+      "distance_m": 22.944,
+      "mean_speed_mps": 0.481,
       "max_speed_mps": 0.5,
-      "reference_path_m": 13.434,
-      "path_efficiency": 0.738,
+      "reference_path_m": 18.491,
+      "path_efficiency": 0.806,
       "total_rotation_deg": 0.0,
-      "vision_range_mae_m": 0.014,
-      "vision_range_p95_m": 0.063,
-      "vision_range_bias_m": 0.009,
+      "vision_range_mae_m": 0.018,
+      "vision_range_p95_m": 0.067,
+      "vision_range_bias_m": 0.013,
       "vision_mae_by_range_m": {
-        "0-2m": 0.004,
-        "2-4m": 0.018,
-        "4-6m": 0.048
+        "0-2m": 0.006,
+        "2-4m": 0.019,
+        "4-6m": 0.043
       },
-      "vision_detection_rate": 1.0,
-      "vision_phantom_rate": 0.0003,
-      "vision_samples": 10985,
-      "plans": 9,
+      "vision_detection_rate": 0.9999,
+      "vision_phantom_rate": 0.0007,
+      "vision_samples": 14293,
+      "plans": 14,
       "start": [
-        -5.8,
-        -3.2
+        -7.8,
+        -4.2
       ],
-      "start_yaw_deg": -11.1,
+      "start_yaw_deg": -160.4,
       "goal": [
-        5.8,
-        3.2
+        7.8,
+        4.2
       ],
-      "timestamp": "2026-10-01T14:48:40"
+      "timestamp": "2026-11-26T11:02:16"
     }
   ]
 }

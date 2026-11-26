@@ -25,7 +25,8 @@ from typing import List, Optional, Tuple
 
 import cv2
 import numpy as np
-from omni_nav360.core.geometry import (Arena, min_signed_distance, Obstacle, Placement,
+from omni_nav360.core.geometry import (Arena, DEFAULT_ARENA_SIZE, DEFAULT_GOAL, DEFAULT_START,
+                                       min_signed_distance, Obstacle, Placement,
                                        WorldDescription)
 from omni_nav360.core.planning import build_costmap, GridSpec, path_length, plan
 from omni_nav360.core.scenes import get_scene, PARKING_DEPTH, Part, Piece, Scene, SCENE_NAMES
@@ -77,8 +78,8 @@ def reference_path(world: WorldDescription, robot_radius: float, resolution: flo
 
 def generate_world(seed: int, num_obstacles: Optional[int] = None,
                    arena: Optional[Arena] = None,
-                   start: Tuple[float, float] = (-5.8, -3.2),
-                   goal: Tuple[float, float] = (5.8, 3.2),
+                   start: Tuple[float, float] = DEFAULT_START,
+                   goal: Tuple[float, float] = DEFAULT_GOAL,
                    scene: str = 'room', start_yaw: Optional[float] = None,
                    robot_radius: float = 0.22, min_gap: float = 0.7,
                    start_goal_clearance: float = 1.1, corridor_bias: float = 0.45,
@@ -468,9 +469,10 @@ def main(argv=None):
     p.add_argument('--seed', type=int, default=7)
     p.add_argument('--scene', choices=SCENE_NAMES, default='room')
     p.add_argument('--obstacles', type=int, default=None, help='pieces used (scene default)')
-    p.add_argument('--start', type=float, nargs=2, default=(-5.8, -3.2))
-    p.add_argument('--goal', type=float, nargs=2, default=(5.8, 3.2))
-    p.add_argument('--arena', type=float, nargs=2, default=(14.0, 9.0), help='length width [m]')
+    p.add_argument('--start', type=float, nargs=2, default=DEFAULT_START)
+    p.add_argument('--goal', type=float, nargs=2, default=DEFAULT_GOAL)
+    p.add_argument('--arena', type=float, nargs=2, default=DEFAULT_ARENA_SIZE,
+                   help='length width [m]')
     p.add_argument('--out', default=os.path.expanduser('~/.ros/omni_nav360/worlds'))
     args = p.parse_args(argv)
     world = generate_world(args.seed, args.obstacles, Arena(*args.arena),
