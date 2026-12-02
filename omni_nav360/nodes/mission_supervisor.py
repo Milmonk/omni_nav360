@@ -34,11 +34,10 @@ from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import OccupancyGrid, Odometry, Path
 import numpy as np
 from omni_nav360.core.evaluation import RunEvaluator, session_statistics
-from omni_nav360.core.geometry import WorldDescription
+from omni_nav360.core.geometry import ROBOT_SPAWN_Z, WorldDescription
 from omni_nav360.core.planning import GridSpec, path_length
 from omni_nav360.core.report import render_mission_report
-from omni_nav360.core.world_gen import (generate_world, model_poses, reference_path,
-                                        ROBOT_SPAWN_Z)
+from omni_nav360.core.world_gen import generate_world, model_poses, reference_path
 from omni_nav360.gz_utils import set_model_poses
 from omni_nav360.ros_utils import spin_node, yaw_from_quaternion
 import rclpy

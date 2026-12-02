@@ -1,15 +1,17 @@
 """Tests of the random world generator."""
 
 import math
+import os
 import xml.etree.ElementTree as ET
 
 import numpy as np
 from omni_nav360.core.geometry import (min_signed_distance, Obstacle, raycast_ranges,
-                                       signed_distance, WorldDescription)
+                                       signed_distance, world_file_base, WorldDescription)
 from omni_nav360.core.scenes import get_scene, PARKING_DEPTH
-from omni_nav360.core.world_gen import (generate_world, model_poses, parquet_texture,
+from omni_nav360.core.world_gen import (generate_world, main, model_poses, parquet_texture,
                                         reference_path, world_to_sdf)
 import pytest
+import yaml
 
 
 def test_same_seed_same_world():
@@ -51,6 +53,17 @@ def test_every_pool_piece_has_a_pose_and_unused_ones_are_parked():
     for name, _x, _y, z, _yaw in poses:
         assert (z == 0.0) == (name in used)
         assert z in (0.0, PARKING_DEPTH)
+
+
+def test_command_line_writes_the_files_the_launch_file_reads(tmp_path):
+    main(['--seed', '3', '--scene', 'blocks', '--start-yaw', '-1.25', '--start', '-7.8', '-4.2',
+          '--out', str(tmp_path)])
+    base = world_file_base(str(tmp_path), 'blocks', 3)
+    with open(base + '.yaml') as f:
+        desc = yaml.safe_load(f)
+    assert os.path.isfile(base + '.sdf')
+    assert desc['scene'] == 'blocks' and desc['start_yaw'] == -1.25
+    assert desc['num_obstacles'] == 44 and desc['start'] == [-7.8, -4.2]
 
 
 def test_description_roundtrip():

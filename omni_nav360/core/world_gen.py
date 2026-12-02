@@ -27,7 +27,7 @@ import cv2
 import numpy as np
 from omni_nav360.core.geometry import (Arena, DEFAULT_ARENA_SIZE, DEFAULT_GOAL, DEFAULT_START,
                                        min_signed_distance, Obstacle, Placement,
-                                       WorldDescription)
+                                       world_file_base, WorldDescription)
 from omni_nav360.core.planning import build_costmap, GridSpec, path_length, plan
 from omni_nav360.core.scenes import get_scene, PARKING_DEPTH, Part, Piece, Scene, SCENE_NAMES
 import yaml
@@ -35,7 +35,6 @@ import yaml
 # Gazebo visibility flags: the navigation cameras use visibility_mask = 0x1,
 # helper visuals (start/goal markers) use flag 0x2, so only the GUI sees them.
 MARKER_VISIBILITY_FLAG = 0x2
-ROBOT_SPAWN_Z = 0.01
 
 
 def _perimeter_points(obs: Obstacle, n: int = 48) -> np.ndarray:
@@ -451,7 +450,7 @@ def write_world(world: WorldDescription, out_dir: str, robot_radius: float = 0.2
         texture = os.path.join(out_dir, f'parquet_{length:.1f}x{width:.1f}.png')
         if not os.path.isfile(texture):
             cv2.imwrite(texture, parquet_texture(length, width, scene.floor_color))
-    base = os.path.join(out_dir, f'world_{world.scene}_seed{world.seed}')
+    base = world_file_base(out_dir, world.scene, world.seed)
     with open(base + '.sdf', 'w') as f:
         f.write(world_to_sdf(world, texture))
     desc = world.to_dict()
@@ -473,10 +472,13 @@ def main(argv=None):
     p.add_argument('--goal', type=float, nargs=2, default=DEFAULT_GOAL)
     p.add_argument('--arena', type=float, nargs=2, default=DEFAULT_ARENA_SIZE,
                    help='length width [m]')
+    p.add_argument('--start-yaw', type=float, default=None,
+                   help='start heading [rad] (default: random)')
     p.add_argument('--out', default=os.path.expanduser('~/.ros/omni_nav360/worlds'))
     args = p.parse_args(argv)
     world = generate_world(args.seed, args.obstacles, Arena(*args.arena),
-                           tuple(args.start), tuple(args.goal), scene=args.scene)
+                           tuple(args.start), tuple(args.goal), scene=args.scene,
+                           start_yaw=args.start_yaw)
     sdf, desc = write_world(world, args.out)
     print(f'World written to {sdf}\nDescription   {desc}')
 

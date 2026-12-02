@@ -10,6 +10,7 @@ referee (mission supervisor) uses to measure the real clearance of the robot.
 
 from dataclasses import asdict, dataclass, field
 import math
+import os
 from typing import Dict, List, Sequence, Tuple
 
 import numpy as np
@@ -84,6 +85,12 @@ def min_signed_distance(obstacles: Sequence[Obstacle], px, py):
 DEFAULT_ARENA_SIZE = (18.0, 11.0)          # length (x) x width (y) [m]
 DEFAULT_START = (-7.8, -4.2)
 DEFAULT_GOAL = (7.8, 4.2)
+ROBOT_SPAWN_Z = 0.01
+
+
+def world_file_base(out_dir: str, scene: str, seed: int) -> str:
+    """Path of a generated world without extension (``.sdf`` world, ``.yaml`` description)."""
+    return os.path.join(out_dir, f'world_{scene}_seed{seed}')
 
 
 @dataclass

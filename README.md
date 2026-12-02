@@ -38,37 +38,42 @@ ROS 2 Jazzy musí byť nainštalovaný podľa [oficiálneho návodu](https://doc
 ```bash
 sudo apt update
 sudo apt install ros-jazzy-desktop ros-dev-tools ros-jazzy-ros-gz ros-jazzy-xacro \
-                 ros-jazzy-cv-bridge ros-jazzy-message-filters \
-                 python3-opencv python3-scipy python3-yaml
+                 ros-jazzy-cv-bridge ros-jazzy-message-filters python3-venv
 ```
 
-Gazebo Harmonic sa nainštaluje spolu s `ros-jazzy-ros-gz`. Balík `ros-dev-tools` obsahuje `colcon` a `rosdep`.
+Gazebo Harmonic sa nainštaluje spolu s `ros-jazzy-ros-gz`. Balík `ros-dev-tools` obsahuje `colcon`.
+Python knižnice uzlov (OpenCV, SciPy) sa inštalujú do virtuálneho prostredia **venv** zo súboru
+[`requirements.txt`](requirements.txt).
 
 ### 2.2 Stiahnutie a zostavenie
 
-Repozitár: **https://github.com/&lt;TIBOR&gt;/omni_nav360** (verejný repozitár; adresu doplníme).
+Repozitár: **https://github.com/Milmonk/omni_nav360**
 
 ```bash
 mkdir -p ~/omni_nav_ws/src
 cd ~/omni_nav_ws/src
-git clone https://github.com/<TIBOR>/omni_nav360.git omni_nav360
+git clone https://github.com/Milmonk/omni_nav360.git omni_nav360
 ```
 
-Namiesto `git clone` sa dá na GitHube stiahnuť ZIP (*Code → Download ZIP*) a rozbaliť ho do
-`~/omni_nav_ws/src/`. Na názve rozbaleného priečinka nezáleží.
+Namiesto `git clone` sa dá na GitHube stiahnuť ZIP (*Code → Download ZIP*), rozbaliť ho do
+`~/omni_nav_ws/src/` a rozbalený priečinok (napr. `omni_nav360-main`) premenovať na `omni_nav360`.
 
 ```bash
 cd ~/omni_nav_ws
+python3 -m venv --system-site-packages venv      # venv vidí aj knižnice ROS 2
+touch venv/COLCON_IGNORE                         # colcon priečinok venv nezostavuje
+source venv/bin/activate
+pip install -r src/omni_nav360/requirements.txt  # NumPy 1.x, OpenCV, SciPy
 source /opt/ros/jazzy/setup.bash
-# doinštalovanie prípadných chýbajúcich závislostí
-# (pri prvom použití rosdep najprv: sudo rosdep init && rosdep update;
-#  na Linux Mint pridajte na koniec príkazu: --os=ubuntu:noble)
-rosdep install --from-paths src --ignore-src -y
-colcon build --symlink-install
+python3 -m colcon build --symlink-install
 source install/setup.bash
 ```
 
-V každom novom termináli treba zopakovať `source /opt/ros/jazzy/setup.bash` a `source ~/omni_nav_ws/install/setup.bash`.
+Zostavenie cez **`python3 -m colcon build`** (nie iba `colcon build`) zapíše do spúšťacích skriptov uzlov
+Python z venv, takže uzly používajú knižnice z venv. NumPy musí zostať vo verzii 1.x, lebo ROS 2 Jazzy
+(`cv_bridge`) je skompilovaný pre NumPy 1.26, preto treba inštalovať knižnice z `requirements.txt`.
+V každom novom termináli treba zopakovať `source ~/omni_nav_ws/venv/bin/activate`,
+`source /opt/ros/jazzy/setup.bash` a `source ~/omni_nav_ws/install/setup.bash`.
 
 ### 2.3 Spustenie
 
@@ -100,7 +105,7 @@ po poslednej jazde aj `session_summary.json`.
 ```bash
 ros2 run omni_nav360 run_trials --runs 20                  # 20 jázd bez okien + summary.md / summary.csv
 ros2 run omni_nav360 run_trials --runs 20 --scene blocks
-colcon test --packages-select omni_nav360 && colcon test-result --verbose   # 67 testov + kontrola štýlu
+python3 -m colcon test --packages-select omni_nav360 && colcon test-result --verbose  # 68 testov + štýl
 ```
 
 ## 3. Architektúra
@@ -231,7 +236,8 @@ dozadu, bez jediného otočenia. Výsledky každej jazdy (JSON, obrázok, tabuľ
 | Problém | Riešenie |
 |---|---|
 | `Package 'omni_nav360' not found` | V termináli chýba `source ~/omni_nav_ws/install/setup.bash`. |
-| `rosdep`: `Unsupported OS [mint]` | Na Linux Mint pridajte `--os=ubuntu:noble` alebo najprv `export ROS_OS_OVERRIDE=ubuntu:24.04:noble`. |
+| `No module named 'cv2'` (alebo `'scipy'`), `compiled using NumPy 1.x cannot be run in NumPy 2.x` | Nie je aktivovaný venv, chýbajú knižnice z `requirements.txt`, alebo sa zostavovalo iba `colcon build`. Aktivovať venv, `pip install -r src/omni_nav360/requirements.txt` a znova `python3 -m colcon build --symlink-install`. |
+| Chýba niektorý balík ROS 2 | `rosdep install --from-paths src --ignore-src -y` (prvýkrát `sudo rosdep init && rosdep update`, na Linux Mint pridať `--os=ubuntu:noble`). |
 | Robot stojí, stav `WAITING_FOR_MAP`, alebo je hneď „v cieli“ | Beží stará simulácia z predošlého spustenia: `pkill -f "gz sim"; pkill -f omni_nav360` a spustiť znova. |
 | Simulácia ide pomaly | `headless:=true` (prípadne aj `rviz:=false`), výsledky sa nemenia (všetko beží v čase simulácie). |
 | Hlásenie `process has died … gz sim` pri ukončení | Neškodné, Gazebo sa pri vypínaní ukončuje signálom. |
@@ -240,8 +246,9 @@ dozadu, bez jediného otočenia. Výsledky každej jazdy (JSON, obrázok, tabuľ
 
 ### Softvér a dokumentácia
 
-1. ROS 2 Jazzy Jalisco – dokumentácia a tutoriály (uzly, topicy, parametre, launch, tf2).
-   <https://docs.ros.org/en/jazzy/>
+1. ROS 2 Jazzy Jalisco – dokumentácia a tutoriály (uzly, topicy, parametre, launch, tf2, Python knižnice
+   vo virtuálnom prostredí). <https://docs.ros.org/en/jazzy/>,
+   <https://docs.ros.org/en/jazzy/How-To-Guides/Using-Python-Packages.html>
 2. Gazebo Harmonic – dokumentácia (SDFormat svety, senzory kamier, systémy `VelocityControl`
    a `OdometryPublisher`, služba `set_pose_vector`). <https://gazebosim.org/docs/harmonic/>,
    <https://gazebosim.org/api/sim/8/>

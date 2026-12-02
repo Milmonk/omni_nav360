@@ -1,0 +1,9 @@
+# Python libraries of the omni_nav360 nodes, installed into a virtual environment
+# (see README, section 2.2):
+#   python3 -m venv --system-site-packages venv && source venv/bin/activate
+#   pip install -r requirements.txt
+# NumPy must stay 1.x: ROS 2 Jazzy (cv_bridge, message types) is built against NumPy 1.26.
+numpy>=1.26,<2
+opencv-python-headless>=4.6,<4.12
+scipy>=1.11,<1.18
+PyYAML>=6.0
